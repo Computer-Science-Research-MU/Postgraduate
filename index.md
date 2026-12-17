@@ -9,7 +9,8 @@ Prospective research postgraduate students can find information on our programme
 - [MHG04 (FT), MHG05 (PT) M.Sc. Computer Science](https://www.maynoothuniversity.ie/study-maynooth/postgraduate-studies/courses/msc-computer-science)
 
 ## Contacts
-- Department of Computer Science **Research Postgraduate Coordinator**: [Prof. John McDonald](mailto://John.McDonald@mu.ie), Office 115, Eolas Building. 
+- Department of Computer Science **Research Postgraduate Coordinator**: [Dr. Edgar Galván](mailto://Edgar.Galvan@mu.ie), Office 109, Eolas Building. 
+- Department of Computer Science **CS865 / 875 Module Coordinator**: [Dr. Ralf Bierig](mailto://Ralf.Bierig@mu.ie).
 - Department of Computer Science **Research Postgraduate Representative** (Postgraduate Feedback Council): Frank Gallagher.
 
 ## Documents & Policies
